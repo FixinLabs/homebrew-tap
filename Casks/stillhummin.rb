@@ -3,9 +3,9 @@
 cask "stillhummin" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.1.0"
-  sha256 arm:   "0ca19dfca182cab3042085f3bdd421464150963b7ba2303921ab4909b3fddff3",
-         intel: "384e69b264e7dc0faf7cceafd560ecacb4aee0d48fdb1d051cd560c50c617907"
+  version "2.2.0"
+  sha256 arm:   "0f2d0034c59e7e6ac83e1038bf751cfb110d51ebed240d590be3ab5eb7651ac9",
+         intel: "7263b74d0e37d61b284b67afa1e8c887b74de1def3e9190896f6b824a51d2bc4"
 
   url "https://downloads.fixinlabs.com/stillhummin/#{version}/stillhummin-osx-#{arch}.dmg"
   name "Still Hummin’"
