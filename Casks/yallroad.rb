@@ -2,9 +2,9 @@
 cask "yallroad" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.2.1"
-  sha256 arm:   "d2559b2247de616c426956af5d88bdbe8a66ee1f9b02d9046e36bdad8cdbad1e",
-         intel: "ac7326be9ae8945cc68476287f64df13adc1b09e9242c26e9e6dd987574381fc"
+  version "1.3.0"
+  sha256 arm:   "bd4002cf2bf5ad1e3364b1bc1fdf046b72b72bc230929c12fcccfac31721ccc6",
+         intel: "f187a75e95596d72fc56579b4c3b426f0f55c8bbd198185bf837d8a94c0df0ea"
 
   url "https://downloads.yallroad.com/yallroad/#{version}/yallroad-osx-#{arch}.dmg"
   name "Y’all Road"
