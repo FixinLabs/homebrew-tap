@@ -2,7 +2,7 @@
 class YallroadCli < Formula
   desc "Compare and merge files, folders and tables on the command-line"
   homepage "https://yallroad.com/"
-  version "1.3.0"
+  version "1.4.0"
   license :cannot_represent
 
   livecheck do
@@ -13,23 +13,23 @@ class YallroadCli < Formula
     depends_on macos: :monterey
 
     on_arm do
-      url "https://downloads.yallroad.com/yallroad/1.3.0/yallroad-cli-osx-arm64.tar.gz"
-      sha256 "21da7d6cfdf333f6bab1e6f1876003f9a15b8f27145461bfba010dfa27b3c288"
+      url "https://downloads.yallroad.com/yallroad/1.4.0/yallroad-cli-osx-arm64.tar.gz"
+      sha256 "cdbcb4e1fa9b892f169f61b91bc8413c58543a88404596fdf4c532dfe42d50e3"
     end
     on_intel do
-      url "https://downloads.yallroad.com/yallroad/1.3.0/yallroad-cli-osx-x64.tar.gz"
-      sha256 "baf70fd1ef6e52ffdc29d0f55d1f9373479d7b4496673f4097d65c9dadd2b2af"
+      url "https://downloads.yallroad.com/yallroad/1.4.0/yallroad-cli-osx-x64.tar.gz"
+      sha256 "8d47eea388b162b9291bc699becc92ceebe0d10b44384cbb7d26d0b7ad0ac39f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://downloads.yallroad.com/yallroad/1.3.0/yallroad-cli-linux-arm64.tar.gz"
-      sha256 "bddd75f5d8719eaa2f9703657eadf1f0f1db2e8f98da0b3579a30fc67fe0de5a"
+      url "https://downloads.yallroad.com/yallroad/1.4.0/yallroad-cli-linux-arm64.tar.gz"
+      sha256 "9ed897045dcbb6aa947ba3807cdc8da461e0914bc6d50f9f5124331e46c04637"
     end
     on_intel do
-      url "https://downloads.yallroad.com/yallroad/1.3.0/yallroad-cli-linux-x64.tar.gz"
-      sha256 "9a1f7f5aaed424db85ecbd1b14e8486418fc7edfeb7667b77c3885ce6629bd78"
+      url "https://downloads.yallroad.com/yallroad/1.4.0/yallroad-cli-linux-x64.tar.gz"
+      sha256 "91263d151870737b206bebfcde785db17cd6f2aac3569c1d54b53d9524c54848"
     end
   end
 
